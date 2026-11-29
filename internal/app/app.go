@@ -10,6 +10,7 @@ import (
 
 	"github.com/MaksimovYuriy/ITPS/internal/config"
 	"github.com/MaksimovYuriy/ITPS/internal/controller/restapi"
+	v1 "github.com/MaksimovYuriy/ITPS/internal/controller/restapi/v1"
 	"github.com/MaksimovYuriy/ITPS/pkg/logger"
 	"github.com/MaksimovYuriy/ITPS/pkg/storage/postgres"
 	"github.com/joho/godotenv"
@@ -50,7 +51,8 @@ func Run() error {
 	// Юзкейсы
 
 	// Сервер
-	router := restapi.NewRouter()
+	controller := v1.NewController()
+	router := restapi.NewRouter(controller)
 	server := restapi.NewServer(config.HTTP, router)
 	apiErrors := make(chan error, 1)
 	go func() {
