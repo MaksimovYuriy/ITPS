@@ -1,0 +1,10 @@
+time=2026-11-29T13:53:46.232+03:00 level=INFO msg="database initialization successful"
+time=2026-11-29T13:53:46.233+03:00 level=INFO msg="application started"
+time=2026-11-29T14:17:21.798+03:00 level=INFO msg="database initialization successful"
+time=2026-11-29T14:17:21.798+03:00 level=INFO msg="API started" 0.0.0.0=8080
+time=2026-11-29T14:17:44.314+03:00 level=INFO msg="API shutting sown"
+time=2026-11-29T14:17:44.314+03:00 level=INFO msg="API stopped"
+time=2026-11-29T14:18:02.852+03:00 level=INFO msg="database initialization successful"
+time=2026-11-29T14:18:02.852+03:00 level=INFO msg="API started" 127.0.0.1=8080
+time=2026-11-29T14:18:16.365+03:00 level=INFO msg="API shutting sown"
+time=2026-11-29T14:18:16.366+03:00 level=INFO msg="API stopped"
