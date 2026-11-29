@@ -20,8 +20,8 @@ func Run() error {
 	appCtx, appCancel := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer appCancel()
 	// Конфиг
-	// Общая подгрузка файла окружения
-	if err := godotenv.Load(); err != nil {
+	// При локальном запуске читаем .env; в Compose окружение уже задано.
+	if err := godotenv.Load(); err != nil && !os.IsNotExist(err) {
 		return fmt.Errorf("load .env: %w", err)
 	}
 	// Инициализация объекта структуры

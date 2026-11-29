@@ -1,1 +1,23 @@
+# Локальные переменные и секреты
 .env
+.env.*
+!.env.example
+
+# Логи
+*.log
+
+# Результаты сборки
+/bin/
+/dist/
+/api
+*.test
+coverage.out
+coverage.html
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
